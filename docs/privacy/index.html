@@ -56,7 +56,7 @@ footer a{color:var(--muted)}
 <h2>Cookies</h2>
 <p>This site's own code sets no cookies and uses no browser storage. The only cookies are Google Analytics', outside the EEA, the UK and Switzerland, as described above. There are no ads or advertising trackers.</p>
 <h2>Product links</h2>
-<p>Product links open a short page on nurseisangel.com/go/… that sends you straight on to the store (Amazon or platform.88eggs.com). The link may carry a tag naming this site. The store's own privacy policy applies there.</p>
+<p>Product links open a short page on nurseisangel.com/go/… that sends you straight on to the store (honeystorm.printify.me). The link may carry a tag naming this site. The store's own privacy policy applies there.</p>
 <h2>Feedback</h2>
 <p>If you send us feedback in Nurse Is Angel (through the feedback button, form or app screen), we receive your message, the kind of feedback you chose, an optional star rating, the page or app version you were using, and your language setting. We ask for your email only if you want a reply, and we keep it only if you tick the box allowing us to contact you; we delete it after at most 90 days. We don't use cookies or tracking for feedback, and we don't collect device identifiers. We also store the IP address your feedback was sent from, to prevent abuse; it is deleted with your feedback after one year. Feedback is stored by PTK Studio's 88eggs service (hosted in the United States), used only to fix problems and improve Nurse Is Angel, never sold or shared, and deleted after one year. To have your feedback deleted sooner, contact us at hello@mochi-factory.com.</p>
 <h2>Who we share data with</h2>
@@ -79,8 +79,7 @@ footer a{color:var(--muted)}
 <script>
 (function(){"use strict";
 var api="https://api.88eggs.com/funnel/v1/nurseisangel";
-// The link's own ?src= wins; else the page's default (data-src, e.g. "yt" on the YouTube channel pages, R99).
-var q=new URLSearchParams(location.search);var src=(q.get("src")||document.documentElement.getAttribute("data-src")||"").toLowerCase().replace(/[^a-z0-9_-]/g,"").slice(0,32);
+var q=new URLSearchParams(location.search);var src=(q.get("src")||"").toLowerCase().replace(/[^a-z0-9_-]/g,"").slice(0,32);
 function send(o){if(src)o.src=src;var b=JSON.stringify(o);
  try{if(navigator.sendBeacon&&navigator.sendBeacon(api,b))return;}catch(e){}
  try{fetch(api,{method:"POST",body:b,keepalive:true,mode:"cors",credentials:"omit"});}catch(e){}}
